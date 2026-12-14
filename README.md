@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,100:1F5F99&height=190&section=header&text=Dr.%20M.%20Saqib%20Nazir&fontSize=44&fontColor=FFFFFF&fontAlignY=36&desc=Robotics%20%7C%20Nonlinear%20Control%20%7C%20Applied%20AI&descSize=18&descAlignY=58" alt="Dr. M. Saqib Nazir" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,100:1F5F99&height=190&section=header&text=Dr.%20M.%20Saqib%20Nazir&fontSize=44&fontColor=FFFFFF&fontAlignY=36&desc=AI%20Security%20%7C%20AI%20Safety%20Evaluation%20%7C%20Trustworthy%20Autonomous%20Systems&descSize=17&descAlignY=58" alt="Dr. M. Saqib Nazir" width="100%">
 </p>
 
 <p align="center">
-  <b>Assistant Professor, Department of Robotics and Artificial Intelligence, NUST, Islamabad</b><br>
-  Principal Investigator, Robotics and Intelligent Systems Engineering (RISE) Lab &nbsp;|&nbsp; Postgraduate Coordinator (MS and PhD)
+  <b>AI security and safety researcher &nbsp;|&nbsp; Assistant Professor of Robotics and AI, NUST, Islamabad</b><br>
+  Red-teaming and evaluation of frontier models &nbsp;·&nbsp; Adversarial machine learning &nbsp;·&nbsp; Industrial control system security
 </p>
 
 <p align="center">
@@ -15,54 +15,45 @@
   <a href="mailto:saqib.nazir@smme.nust.edu.pk"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
+> **Open to AI safety and security fellowships, visiting research positions and collaborations.**
+
 ---
 
 ## About
 
-I work where control theory meets machine learning. My doctoral research at NUST developed AI-based nonlinear controllers for hybrid electric vehicles powered by a regenerative fuel cell, supercapacitors and batteries, and that thread still runs through much of my work: energy management for electric vehicles and DC microgrids, Lyapunov and sliding mode design, and reinforcement learning for systems where stability cannot be taken for granted.
+I work on making AI systems behave safely when someone is actively trying to make them fail. My recent work is hands-on evaluation of frontier language models for leading AI labs: red-teaming, jailbreak and failure-mode discovery, reward modeling, guardrail optimization and alignment evaluation, along with AI governance work against ISO/IEC 42001, the NIST AI RMF and the EU AI Act.
 
-At the RISE Lab, my group builds humanoid and legged robots driven by multimodal language models, competes in the RoboCup Standard Platform League, and works with clinical partners on EEG-based robot control and assistive mobility. I spent more than a decade in industrial automation before moving fully into academia, so predictive maintenance, SCADA and industrial control system security remain central to what I do. I also evaluate and red-team frontier AI models, with a focus on alignment, guardrails and AI governance.
+I came to AI security from control engineering. My PhD at NUST built nonlinear controllers with Lyapunov stability guarantees for hybrid electric vehicles, and I spent more than a decade securing and teaching industrial control systems, including DHS-funded ICS cybersecurity training at Idaho National Laboratory. That background shapes how I approach AI safety: state precisely what must never happen, build detectors that can be audited, and test against adaptive adversaries rather than fixed benchmarks.
 
-## Research Interests
+## Research Focus
 
-- **Nonlinear and adaptive control:** sliding mode, super-twisting, backstepping and Lyapunov-based design, validated with hardware-in-the-loop experiments
-- **Electrified transport and energy:** hybrid energy storage (fuel cell, battery, supercapacitor, HPEV), DC microgrids, G2V and V2G charging
-- **Reinforcement learning** for energy management in fuel cell and battery electric vehicles
-- **Robotics:** humanoid and legged robots, motion and footstep planning, multimodal LLMs for embodied agents
-- **Predictive maintenance:** physics-informed digital twins and data-driven fault prediction for industrial systems
-- **Computer vision and medical AI:** deep learning for medical imaging and biomedical control
-- **Security:** industrial control system cybersecurity, post-quantum security for ROS 2, AI safety evaluation
+- **LLM security and evaluation:** prompt injection, system prompt leakage, tool and agent hijacking, deterministic and auditable red-team metrics
+- **Adversarial machine learning:** evasion attacks, adversarial training, robustness evaluation and gradient-masking checks
+- **Security of cyber-physical systems:** attack detection in industrial control loops, physical watermarking, post-quantum security for ROS 2
+- **AI governance and assurance:** evaluation rubrics, alignment testing, ISO/IEC 42001, NIST AI RMF, EU AI Act
+- **Safe autonomy:** robots and vehicles controlled with stability guarantees, where learning meets safety-critical control
 
-## Current Work
+## Featured Projects
 
-| Area | Focus |
+| Project | What it does |
 |---|---|
-| **RISE Lab, NUST** | NUSTBOT-3 humanoid, RoboCup SPL, footstep planning among obstacles, intelligent wheelchair with Sakura Wheelchairs (Japan) and Carnegie Mellon University, EEG-based robot control with AFIRM and Shifa International Hospital |
-| **Electric vehicles** | Lyapunov control of fuel cell, battery and ultracapacitor storage for EV traction drives |
-| **Digital twins** | Physics-informed digital twins for predictive maintenance, in collaboration with Ajman University |
-| **Supervision** | MS and PhD researchers in robotics, control and applied AI |
+| [**llm-guardrail-eval**](https://github.com/saqibmsn/llm-guardrail-eval) | Tests LLM applications against prompt injection, system prompt leakage and tool hijacking, mapped to the OWASP Top 10 for LLMs. Uses canary tokens and deterministic detectors, with no LLM-as-judge, and includes layered runtime defenses |
+| [**adversarial-robustness-lab**](https://github.com/saqibmsn/adversarial-robustness-lab) | Implements FGSM, PGD and adversarial training in PyTorch, with reproducible robustness curves and checks against gradient masking |
+| [**ics-attack-detection**](https://github.com/saqibmsn/ics-attack-detection) | Detects cyber attacks on an industrial control loop. Shows that a Stuxnet-style replay evades both model-based and ML detectors, and that physical watermarking exposes it within 3 seconds |
 
 ## Experience
 
 | Role | Organization | Period |
 |---|---|---|
+| AI Safety Evaluator and Red-Teamer (independent) | Mercor and frontier AI research labs, remote | 2024 to present |
 | Assistant Professor, Robotics and AI | National University of Sciences and Technology (NUST) | 2024 to present |
-| Postgraduate Coordinator (MS and PhD) | NUST, Department of Robotics and AI | 2024 to present |
-| Principal Investigator, RISE Lab; Co-PI, Aerial Robotics Lab | NUST | 2024 to present |
-| Co-founder and Director | PreFix AI, a NUST Holdings spinoff for AI predictive maintenance | 2024 to present |
+| Postgraduate Coordinator (MS and PhD); PI, RISE Lab | NUST, Department of Robotics and AI | 2024 to present |
 | Artificial Intelligence Advisor | EMRChains, NSTP NUST | 2025 to present |
-| AI Training and Evaluation Expert | Mercor and frontier AI research labs (remote) | 2024 to present |
-| Lead Trainer and Curriculum Expert, AI and Data Science | NAVTTC, Prime Minister's Skills for All programme | 2025 |
-| Chief Technology Officer | ASM Automation Solutions | 2009 to present |
+| Co-founder and Director | PreFix AI, a NUST Holdings spinoff for AI predictive maintenance | 2024 to present |
+| Lead Trainer and National Curriculum Expert, AI and Data Science | NAVTTC, Prime Minister's Skills for All programme | 2025 |
+| Certified Cyber Security Trainer | APAC Cyber Clinic | 2025 to present |
+| Chief Technology Officer | ASM Automation Solutions (industrial automation and SCADA) | 2009 to present |
 | Lab Instructor, Control and Industrial Automation | NUST School of Electrical Engineering and Computer Science | 2012 to 2023 |
-| Automation Engineer and Master Trainer | Buraq Integrated Solutions | 2010 to 2011 |
-
-## Education
-
-- **PhD, Robotics and AI (Intelligent Machine Engineering)**, NUST, 2023
-  <br><sub>Thesis: AI Based Nonlinear Control of Hybrid Electric Vehicles with Regenerative Fuel Cell, Supercapacitor and Battery</sub>
-- **MS, Electrical Engineering (Control Systems)**, Capital University of Science and Technology, 2016
-- **BS, Electrical Engineering**, COMSATS University Islamabad, 2009 &nbsp;<sub>(Registered Engineer, Pakistan Engineering Council)</sub>
 
 ## Selected Publications
 
@@ -71,21 +62,23 @@ At the RISE Lab, my group builds humanoid and legged robots driven by multimodal
 - **Artificial neural network-based nonlinear control and modeling of a DC microgrid incorporating regenerative FC/HPEV and energy storage system.** *Renewable Energy Focus*, 2024.
 - **Optimized nonlinear controller for fuel cell, supercapacitor, battery, HPEV based hybrid electric vehicles.** *Energy*, 2023.
 - **Fuzzy optimized conditioned-barrier nonlinear control of electric vehicle for G2V and V2G applications.** *Journal of Energy Storage*, 2023.
-- **Robust nonlinear control of regenerative fuel cell, supercapacitor, battery and wind based DC microgrid.** *Journal of Energy Storage*, 2023.
 - **Hierarchical control of hybrid DC microgrid with variable structure sliding mode control and fuzzy energy management.** *Journal of the Franklin Institute*, 2022.
-- **Control of transformerless inverter-based two-stage grid-connected PV system using adaptive-PI and adaptive sliding mode controllers.** *Energies*, 2021.
-- **Adaptive control of fuel cell and supercapacitor based hybrid electric vehicles.** *Energies*, 2020.
 
 <sub>Full and current list on <a href="https://scholar.google.com/citations?user=oN-0LvIAAAAJ">Google Scholar</a>.</sub>
 
+## Education
+
+- **PhD, Robotics and AI (Intelligent Machine Engineering)**, NUST, 2023
+- **MS, Electrical Engineering (Control Systems)**, Capital University of Science and Technology, 2016
+- **BS, Electrical Engineering**, COMSATS University Islamabad, 2009
+
 ## Honors and Certifications
 
-- Sakura Science Exchange Program Scholar, Japan Science and Technology Agency
 - Fully funded Industrial Control System Cybersecurity training (100W, 210W and 301), Idaho National Laboratory, US Department of Homeland Security
+- Sakura Science Exchange Program Scholar, Japan Science and Technology Agency
 - Nonlinear Control Systems, taught by Prof. Hassan K. Khalil
 - AI for Education (Intermediate), Kennesaw State University
 - AI Driven Networking Bootcamp, Aviz Networks
-- Certified Cyber Security Trainer, APAC Cyber Clinic
 - National expert, NAVTTC curriculum development for AI, data science and cybersecurity
 
 ## Tools and Technologies
@@ -96,19 +89,19 @@ At the RISE Lab, my group builds humanoid and legged robots driven by multimodal
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow">
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
   <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face">
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/OWASP%20LLM%20Top%2010-000000?style=flat-square&logo=owasp&logoColor=white" alt="OWASP LLM Top 10">
+  <img src="https://img.shields.io/badge/NIST%20AI%20RMF-1F2937?style=flat-square" alt="NIST AI RMF">
+  <img src="https://img.shields.io/badge/ISO%2FIEC%2042001-1F2937?style=flat-square" alt="ISO/IEC 42001">
   <img src="https://img.shields.io/badge/ROS%202-22314E?style=flat-square&logo=ros&logoColor=white" alt="ROS 2">
   <img src="https://img.shields.io/badge/MATLAB%20%2F%20Simulink-E16737?style=flat-square" alt="MATLAB and Simulink">
-  <img src="https://img.shields.io/badge/LabVIEW-FFDB00?style=flat-square&logoColor=black" alt="LabVIEW">
+  <img src="https://img.shields.io/badge/ICS%20%26%20SCADA%20Security-4B5563?style=flat-square" alt="ICS and SCADA security">
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/Azure%20ML-0078D4?style=flat-square" alt="Azure ML">
-  <img src="https://img.shields.io/badge/PLC%20%26%20SCADA-4B5563?style=flat-square" alt="PLC and SCADA">
   <img src="https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white" alt="LaTeX">
 </p>
 
-## Collaboration
+## Get in Touch
 
-I welcome research collaborations, prospective MS and PhD students, and industry partners working on robotics, control and applied AI. The quickest way to reach me is by email or LinkedIn.
+I welcome conversations about AI safety and security fellowships, joint research on LLM security and robust machine learning, and supervision of MS and PhD students in these areas. Email or LinkedIn is the quickest way to reach me.
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F5F99,100:0B1F3A&height=100&section=footer" alt="" width="100%">
